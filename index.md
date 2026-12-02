@@ -15,8 +15,6 @@ title: ayla
   * specifically from são josé
   * specifically from redacted
 
-i actually don't know what else to add to this list but like i had a lot of fun seeing what like claude and gemini had to say about the list. like i asked them to add the rest of it and they were just making shit up. a lot of it was accurate tho
-
 #### social media:
   * bluesky: <a rel="me" href="https://bsky.app/profile/aylac.top">aylac.top</a>
   * mastodon (I don't use it!): <a rel="me" href="https://wetdry.world/@ayla">ayla@wetdry.world</a>
